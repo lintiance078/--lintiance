@@ -1,0 +1,12 @@
+{
+  "name": "产物名称",
+  "slug": "YYYY-MM-DD-主题",
+  "date": "YYYY-MM-DD",
+  "author": "林天策 & 豆包",
+  "type": "网页",
+  "status": "已完成",
+  "summary": "一句话说明",
+  "files": [
+    { "path": "files/index.html", "desc": "主页面" }
+  ]
+}
