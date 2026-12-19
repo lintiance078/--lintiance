@@ -1,0 +1,18 @@
+{
+  "name": "屏幕漏液标记",
+  "slug": "屏幕漏液标记",
+  "date": "2026-12-19",
+  "author": "林天策 & 豆包",
+  "type": "脚本",
+  "status": "已完成",
+  "summary": "Windows 全屏白色画板，标记并对比屏幕漏液/坏线范围是否扩大",
+  "files": [
+    { "path": "files/屏幕漏液标记.exe", "desc": "主程序单文件版（Windows 64 位，双击直接用，无需安装 Python）" },
+    { "path": "files/screen_leak_marker.py", "desc": "主程序 Python 源码" },
+    { "path": "files/启动.bat", "desc": "源码版启动脚本" },
+    { "path": "files/使用说明.txt", "desc": "完整使用说明" },
+    { "path": "files/效果演示_尺线_模拟数据.png", "desc": "横线/竖线尺子与线标记对比效果演示（模拟数据）" },
+    { "path": "files/效果演示_历史对比_模拟数据.png", "desc": "历史记录叠加对比效果演示（模拟数据）" },
+    { "path": "files/效果演示_线标记_模拟数据.png", "desc": "线标记测长演示（模拟数据）" }
+  ]
+}
