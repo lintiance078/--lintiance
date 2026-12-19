@@ -74,7 +74,8 @@
 2. Tag：`主题-v版本号`，例如 `示例产物-v1.0.0`；更新时版本号递增，如 `v1.0.1`
 3. Release title：`主题 v版本号`，例如 `示例产物 v1.0.0`
 4. 说明（Describe this release）：写清这次放了什么、改了什么，并附产物文件夹链接 `L&d-artifacts/主题/`
-5. 附件（Attach binaries）：把产物打包成 `主题-v版本号.zip` 上传，例如 `示例产物-v1.0.0.zip`；单个附件不超过 2GB
+5. 附件（Attach binaries）：把产物打包上传，附件名一律用**英文或拼音**，格式 `english-slug-v版本号.zip`，例如 `example-tool-v1.0.0.zip`；单个附件不超过 2GB
+   - 注意：GitHub 会丢弃附件文件名里的中文，中文名会变成 `-v1.0.0.zip`，所以附件名不要用中文；Tag 和 Release 标题可以用中文
 6. 勾选 **Set as the latest release**，点 **Publish release**
 7. 没有新文件、只改说明文档的情况下，可以不新建 Release，但在提交信息里说明「无新 Release」
 
