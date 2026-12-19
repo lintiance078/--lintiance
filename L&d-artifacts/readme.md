@@ -1,25 +1,25 @@
 # 产物仓库规范
 
-本仓库存放「林天策 & 豆包」协作产出的全部产物。
-**每个产物 = 一个独立文件夹**，直接放在仓库根目录，并在根目录 `CATALOG.md` 登记。
-本仓库一切使用行为均受根目录 `LICENSE` 文件约束。
+本目录（`L&d-artifacts/`）存放「林天策 & 豆包」协作产出的全部产物。
+**每个产物 = 一个独立文件夹**，直接放在 `L&d-artifacts/` 下，并在 `L&d-artifacts/CATALOG.md` 登记。
+本目录一切使用行为均跟随仓库最外层的 `LICENSE.md`。
 
+> 路径说明：本文件里的「L&d-artifacts 目录」指本文件所在目录；外层仓库根目录只放仓库首页 `README.md` 和 `LICENSE.md`。授权文件不放在本目录里。
 > 给 AI 的指令：提交前请完整读完本文件，严格按以下顺序和格式执行；缺任何一项都不算完成提交。
 
 ## 一、仓库目录结构
 
 | 路径 | 必填 | 说明 |
 | --- | --- | --- |
-| `README.md` | 是 | 本文件，全部规则 |
-| `CATALOG.md` | 是 | 目录索引，只放登记表，不放规则 |
-| `LICENSE` | 是 | 授权许可文件，不要改 |
-| `_template/README.md` | 是 | 产物说明模板，不要改 |
-| `_template/manifest.json` | 是 | 产物清单模板，不要改 |
-| `YYYY-MM-DD-主题/README.md` | 是 | 该产物的说明 |
-| `YYYY-MM-DD-主题/manifest.json` | 是 | 该产物的清单 |
-| `YYYY-MM-DD-主题/files/` | 是 | 该产物的文件本体 |
+| `L&d-artifacts/README.md` | 是 | 本文件，全部规则 |
+| `L&d-artifacts/CATALOG.md` | 是 | 目录索引，只放登记表，不放规则 |
+| `L&d-artifacts/_template/README.md` | 是 | 产物说明模板，不要改 |
+| `L&d-artifacts/_template/manifest.json` | 是 | 产物清单模板，不要改 |
+| `L&d-artifacts/YYYY-MM-DD-主题/README.md` | 是 | 该产物的说明 |
+| `L&d-artifacts/YYYY-MM-DD-主题/manifest.json` | 是 | 该产物的清单 |
+| `L&d-artifacts/YYYY-MM-DD-主题/files/` | 是 | 该产物的文件本体 |
 
-每个产物一个独立文件夹，直接放在仓库根目录，文件夹名格式为 `YYYY-MM-DD-主题`。
+每个产物一个独立文件夹，直接放在 `L&d-artifacts/` 下，文件夹名格式为 `YYYY-MM-DD-主题`。
 
 ## 二、文件夹命名
 
@@ -36,6 +36,8 @@
 2. `manifest.json` —— 产物清单，按 `_template/manifest.json` 模板填写
 3. `files/` —— 产物文件本体，网页、脚本、文档、图片等全部放这里
 
+注意：Git 不保存空文件夹，`files/` 里至少要放一个文件；暂时没有文件就放一个空的 `.gitkeep`。
+
 可选：`prompt.md`，用来记录原始需求或提示词。
 
 ## 四、CATALOG.md 登记规范
@@ -45,6 +47,7 @@
 - 序号从 1 开始顺延，不留空号
 - 文件夹一列必须是相对路径链接，格式：`[YYYY-MM-DD-主题](YYYY-MM-DD-主题/)`
 - 字段：序号｜日期｜产物｜文件夹｜一句话说明｜状态（进行中 / 已完成）
+- 示例行链接是占位用的，第一个真实产物登记后删掉示例行
 
 ## 五、提交信息格式
 
@@ -53,14 +56,15 @@
 
 ## 六、许可与授权
 
-- 本仓库整体适用根目录 `LICENSE` 文件，任何人提交内容即视为同意该协议
-- `LICENSE` 文件不可删除、不可修改
-- 每个产物默认沿用本仓库 `LICENSE`；若产物有单独授权，另在该产物文件夹内放 `LICENSE`
-- 本协议与 README 冲突时，以 `LICENSE` 为准
+- 授权文件为仓库最外层根目录的 `LICENSE.md`，本目录不单独放授权文件
+- 本目录内所有产物统一跟随根目录的 `LICENSE.md`，提交内容即视为同意该协议
+- `LICENSE.md` 不可删除、不可修改
+- 协议与 README 冲突时，以 `LICENSE.md` 为准
 
 ## 七、禁止事项
 
-- 禁止在仓库根目录散放文件（根目录只允许 `README.md`、`CATALOG.md`、`LICENSE`、`_template/` 和各产物文件夹）
+- 禁止在 `L&d-artifacts/` 根下散放文件（只允许 `README.md`、`CATALOG.md`、`_template/` 和各产物文件夹）
+- 禁止在本目录内另放授权文件
 - 禁止缺少三件套中的任何一件
 - 禁止提交密钥、密码、Token、身份证号、手机号等敏感信息
 - 禁止提交超过 100MB 的单个文件
@@ -79,10 +83,10 @@
 
 ## 九、提交前检查清单
 
-- [ ] 产物文件夹建在仓库根目录：`YYYY-MM-DD-主题/`
+- [ ] 产物文件夹建在 `L&d-artifacts/` 下：`YYYY-MM-DD-主题/`
 - [ ] 有填好的 `README.md`
 - [ ] 有填好的 `manifest.json`
-- [ ] `files/` 里有实际产物文件
+- [ ] `files/` 里有实际文件（至少一个）
 - [ ] 已通过「八、安全与脱敏检查」
 - [ ] `CATALOG.md` 表格最后已追加一行，序号连续，链接可点
 - [ ] 没有敏感信息、没有超大文件
